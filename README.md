@@ -1,6 +1,8 @@
 # The World Today — 6 December 2026
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/curtaint/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/curtaint/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A one-page newspaper front page summing up the world's news of Sunday 6 December 2026: a U.S. F-16 down over the Strait of Hormuz, the Fort Hood killer executed, a tunnel fire killing 26 in China, a mine siege in Pakistan, and a missile aimed at Riyadh shot down.
 
